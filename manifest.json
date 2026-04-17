@@ -1,0 +1,13 @@
+{
+  "name": "Junel • Your All-in-One AI",
+  "short_name": "Junel",
+  "description": "28 expert AI tools for crypto, trading, finance, coding, design, image & video generation. Installable PWA.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#a855f7",
+  "icons": [
+    { "src": "https://picsum.photos/id/1015/192/192", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://picsum.photos/id/1015/512/512", "sizes": "512x512", "type": "image/png" }
+  ]
+}
